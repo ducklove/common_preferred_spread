@@ -1,6 +1,6 @@
 {
   "source": "네이버 증권",
-  "lastUpdated": "2026-12-05 00:37:45",
+  "lastUpdated": "2026-12-05 05:41:23",
   "prices": {
     "samsung_elec": {
       "date": "2026-12-04",
@@ -711,9 +711,9 @@
       {
         "id": "SP500",
         "name": "S&P500",
-        "price": 7320.38,
-        "change": -85.6,
-        "changePct": -1.16,
+        "price": 7288.26,
+        "change": -117.72,
+        "changePct": -1.59,
         "marketStatus": "OPEN",
         "unit": null,
         "code": null,
@@ -788,9 +788,9 @@
         {
           "id": "SP500",
           "name": "S&P500",
-          "price": 7320.38,
-          "change": -85.6,
-          "changePct": -1.16,
+          "price": 7288.26,
+          "change": -117.72,
+          "changePct": -1.59,
           "marketStatus": "OPEN",
           "unit": null,
           "code": null,
