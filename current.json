@@ -1,6 +1,6 @@
 {
   "source": "네이버 증권",
-  "lastUpdated": "2026-12-05 05:41:23",
+  "lastUpdated": "2026-12-05 11:46:27",
   "prices": {
     "samsung_elec": {
       "date": "2026-12-04",
@@ -711,10 +711,10 @@
       {
         "id": "SP500",
         "name": "S&P500",
-        "price": 7288.26,
-        "change": -117.72,
-        "changePct": -1.59,
-        "marketStatus": "OPEN",
+        "price": 7297.07,
+        "change": -108.91,
+        "changePct": -1.47,
+        "marketStatus": "CLOSE",
         "unit": null,
         "code": null,
         "time": "2026-05-21",
@@ -727,7 +727,7 @@
   "averageSpread": 44.33,
   "averageSpreadChange": -0.72,
   "indexSpread": 35.54,
-  "indexSpreadChange": -0.48,
+  "indexSpreadChange": 0.15,
   "summary": {
     "market": {
       "id": "KOSPI",
@@ -788,10 +788,10 @@
         {
           "id": "SP500",
           "name": "S&P500",
-          "price": 7288.26,
-          "change": -117.72,
-          "changePct": -1.59,
-          "marketStatus": "OPEN",
+          "price": 7297.07,
+          "change": -108.91,
+          "changePct": -1.47,
+          "marketStatus": "CLOSE",
           "unit": null,
           "code": null,
           "time": "2026-05-21",
