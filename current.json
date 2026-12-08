@@ -1,94 +1,94 @@
 {
   "source": "네이버 증권",
-  "lastUpdated": "2026-12-08 19:45:37",
+  "lastUpdated": "2026-12-09 04:16:16",
   "prices": {
     "samsung_elec": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 186300,
-      "preferredPrice": 154600,
-      "spread": 17.02,
-      "spreadChange": 0.04,
-      "commonChange": 0.43,
-      "preferredChange": 0.39
+      "commonPrice": 186200,
+      "preferredPrice": 154800,
+      "spread": 16.86,
+      "spreadChange": -0.12,
+      "commonChange": 0.38,
+      "preferredChange": 0.52
     },
     "hyundai_motor": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 269500,
-      "preferredPrice": 145400,
-      "spread": 46.05,
-      "spreadChange": 0.49,
-      "commonChange": 0.56,
-      "preferredChange": -0.34
+      "commonPrice": 270000,
+      "preferredPrice": 145500,
+      "spread": 46.11,
+      "spreadChange": 0.55,
+      "commonChange": 0.75,
+      "preferredChange": -0.27
     },
     "hyundai_motor_pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 269500,
-      "preferredPrice": 142200,
-      "spread": 47.24,
-      "spreadChange": -0.11,
-      "commonChange": 0.56,
-      "preferredChange": 0.78
+      "commonPrice": 270000,
+      "preferredPrice": 141900,
+      "spread": 47.44,
+      "spreadChange": 0.09,
+      "commonChange": 0.75,
+      "preferredChange": 0.57
     },
     "hyundai_motor_3pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 269500,
-      "preferredPrice": 140800,
-      "spread": 47.76,
-      "spreadChange": 0.26,
-      "commonChange": 0.56,
-      "preferredChange": 0.07
+      "commonPrice": 270000,
+      "preferredPrice": 141100,
+      "spread": 47.74,
+      "spreadChange": 0.24,
+      "commonChange": 0.75,
+      "preferredChange": 0.28
     },
     "lg_elec": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 151700,
-      "preferredPrice": 54400,
-      "spread": 64.14,
-      "spreadChange": -0.02,
+      "preferredPrice": 54800,
+      "spread": 63.88,
+      "spreadChange": -0.28,
       "commonChange": 1.07,
-      "preferredChange": 1.12
+      "preferredChange": 1.86
     },
     "lg_chem": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 245500,
+      "commonPrice": 246000,
       "preferredPrice": 111800,
-      "spread": 54.46,
-      "spreadChange": 0.9,
-      "commonChange": 9.11,
+      "spread": 54.55,
+      "spreadChange": 0.99,
+      "commonChange": 9.33,
       "preferredChange": 6.99
     },
     "samsung_sdi": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 471500,
-      "preferredPrice": 198600,
-      "spread": 57.88,
-      "spreadChange": 0.76,
-      "commonChange": 6.8,
-      "preferredChange": 4.91
+      "commonPrice": 472500,
+      "preferredPrice": 198500,
+      "spread": 57.99,
+      "spreadChange": 0.87,
+      "commonChange": 7.02,
+      "preferredChange": 4.86
     },
     "amorepacific": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 140900,
-      "preferredPrice": 40100,
-      "spread": 71.54,
-      "spreadChange": -0.07,
-      "commonChange": -0.98,
-      "preferredChange": -0.74
+      "commonPrice": 141200,
+      "preferredPrice": 40200,
+      "spread": 71.53,
+      "spreadChange": -0.08,
+      "commonChange": -0.77,
+      "preferredChange": -0.5
     },
     "samsung_fire": {
       "date": "2026-12-08",
@@ -105,23 +105,23 @@
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 22700,
-      "preferredPrice": 19440,
-      "spread": 14.36,
-      "spreadChange": 2.01,
-      "commonChange": 4.61,
-      "preferredChange": 2.21
+      "commonPrice": 22750,
+      "preferredPrice": 19400,
+      "spread": 14.73,
+      "spreadChange": 2.38,
+      "commonChange": 4.84,
+      "preferredChange": 2.0
     },
     "daishin_sec_2pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 22700,
-      "preferredPrice": 18610,
-      "spread": 18.02,
-      "spreadChange": 2.03,
-      "commonChange": 4.61,
-      "preferredChange": 2.08
+      "commonPrice": 22750,
+      "preferredPrice": 18620,
+      "spread": 18.15,
+      "spreadChange": 2.16,
+      "commonChange": 4.84,
+      "preferredChange": 2.14
     },
     "lg_household": {
       "date": "2026-12-08",
@@ -139,11 +139,11 @@
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 643000,
-      "preferredPrice": 238000,
-      "spread": 62.99,
-      "spreadChange": 1.51,
+      "preferredPrice": 238500,
+      "spread": 62.91,
+      "spreadChange": 1.43,
       "commonChange": 1.1,
-      "preferredChange": -2.86
+      "preferredChange": -2.65
     },
     "doosan_2pref": {
       "date": "2026-12-08",
@@ -160,122 +160,122 @@
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 153000,
-      "preferredPrice": 114900,
-      "spread": 24.9,
-      "spreadChange": -0.85,
-      "commonChange": 0.0,
-      "preferredChange": 1.14
+      "commonPrice": 153100,
+      "preferredPrice": 114800,
+      "spread": 25.02,
+      "spreadChange": -0.73,
+      "commonChange": 0.07,
+      "preferredChange": 1.06
     },
     "samsung_electro": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 963000,
-      "preferredPrice": 335500,
-      "spread": 65.16,
-      "spreadChange": 0.61,
-      "commonChange": 0.42,
-      "preferredChange": -1.32
+      "commonPrice": 964000,
+      "preferredPrice": 336000,
+      "spread": 65.15,
+      "spreadChange": 0.6,
+      "commonChange": 0.52,
+      "preferredChange": -1.18
     },
     "nh_investment": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 25000,
-      "preferredPrice": 21050,
-      "spread": 15.8,
-      "spreadChange": 1.34,
+      "preferredPrice": 21000,
+      "spread": 16.0,
+      "spreadChange": 1.54,
       "commonChange": 3.31,
-      "preferredChange": 1.69
+      "preferredChange": 1.45
     },
     "kumho_petro": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 101200,
-      "preferredPrice": 40350,
-      "spread": 60.13,
-      "spreadChange": 0.6,
-      "commonChange": 5.42,
-      "preferredChange": 3.86
+      "commonPrice": 101400,
+      "preferredPrice": 40400,
+      "spread": 60.16,
+      "spreadChange": 0.63,
+      "commonChange": 5.63,
+      "preferredChange": 3.99
     },
     "cj_cheiljedang": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 191200,
-      "preferredPrice": 107400,
-      "spread": 43.83,
-      "spreadChange": -0.15,
-      "commonChange": -0.73,
-      "preferredChange": -0.46
+      "commonPrice": 191800,
+      "preferredPrice": 108600,
+      "spread": 43.38,
+      "spreadChange": -0.6,
+      "commonChange": -0.42,
+      "preferredChange": 0.65
     },
     "s_oil": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 100800,
-      "preferredPrice": 61600,
-      "spread": 38.89,
-      "spreadChange": -0.2,
-      "commonChange": 0.0,
-      "preferredChange": 0.33
+      "commonPrice": 100900,
+      "preferredPrice": 62100,
+      "spread": 38.45,
+      "spreadChange": -0.64,
+      "commonChange": 0.1,
+      "preferredChange": 1.14
     },
     "lg": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 108700,
-      "preferredPrice": 63800,
-      "spread": 41.31,
-      "spreadChange": 2.55,
+      "preferredPrice": 63900,
+      "spread": 41.21,
+      "spreadChange": 2.45,
       "commonChange": 5.33,
-      "preferredChange": 0.95
+      "preferredChange": 1.11
     },
     "cj": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 145200,
-      "preferredPrice": 65400,
-      "spread": 54.96,
-      "spreadChange": 1.28,
-      "commonChange": 3.79,
-      "preferredChange": 0.93
+      "commonPrice": 145100,
+      "preferredPrice": 65300,
+      "spread": 55.0,
+      "spreadChange": 1.32,
+      "commonChange": 3.72,
+      "preferredChange": 0.77
     },
     "cj_4pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 145200,
+      "commonPrice": 145100,
       "preferredPrice": 140900,
-      "spread": 2.96,
-      "spreadChange": 1.74,
-      "commonChange": 3.79,
+      "spread": 2.89,
+      "spreadChange": 1.67,
+      "commonChange": 3.72,
       "preferredChange": 1.95
     },
     "doosan_fuelcell": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 30450,
-      "preferredPrice": 4700,
-      "spread": 84.56,
-      "spreadChange": 0.81,
-      "commonChange": 6.1,
-      "preferredChange": 0.75
+      "commonPrice": 30350,
+      "preferredPrice": 4695,
+      "spread": 84.53,
+      "spreadChange": 0.78,
+      "commonChange": 5.75,
+      "preferredChange": 0.64
     },
     "doosan_fuelcell_2pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 30450,
-      "preferredPrice": 6740,
-      "spread": 77.87,
-      "spreadChange": 1.21,
-      "commonChange": 6.1,
-      "preferredChange": 0.6
+      "commonPrice": 30350,
+      "preferredPrice": 6750,
+      "spread": 77.76,
+      "spreadChange": 1.1,
+      "commonChange": 5.75,
+      "preferredChange": 0.75
     },
     "byc": {
       "date": "2026-12-08",
@@ -292,88 +292,88 @@
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 6620,
+      "commonPrice": 6650,
       "preferredPrice": 1405,
-      "spread": 78.78,
-      "spreadChange": 1.11,
-      "commonChange": 6.26,
+      "spread": 78.87,
+      "spreadChange": 1.2,
+      "commonChange": 6.74,
       "preferredChange": 1.01
     },
     "solus_2pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 6620,
+      "commonPrice": 6650,
       "preferredPrice": 1905,
-      "spread": 71.22,
-      "spreadChange": 0.87,
-      "commonChange": 6.26,
+      "spread": 71.35,
+      "spreadChange": 1.0,
+      "commonChange": 6.74,
       "preferredChange": 3.14
     },
     "nexen_tire": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 5370,
+      "commonPrice": 5390,
       "preferredPrice": 3650,
-      "spread": 32.03,
-      "spreadChange": 0.29,
-      "commonChange": 0.56,
+      "spread": 32.28,
+      "spreadChange": 0.54,
+      "commonChange": 0.94,
       "preferredChange": 0.14
     },
     "sebang": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 12330,
+      "commonPrice": 12300,
       "preferredPrice": 8200,
-      "spread": 33.5,
-      "spreadChange": 2.15,
-      "commonChange": 6.48,
+      "spread": 33.33,
+      "spreadChange": 1.98,
+      "commonChange": 6.22,
       "preferredChange": 3.14
     },
     "hanjinkal": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 194300,
-      "preferredPrice": 77200,
-      "spread": 60.27,
-      "spreadChange": -1.14,
-      "commonChange": -8.99,
-      "preferredChange": -6.31
+      "commonPrice": 195900,
+      "preferredPrice": 77400,
+      "spread": 60.49,
+      "spreadChange": -0.92,
+      "commonChange": -8.24,
+      "preferredChange": -6.07
     },
     "amore_holdings": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 28950,
+      "commonPrice": 28900,
       "preferredPrice": 11360,
-      "spread": 60.76,
-      "spreadChange": -1.12,
-      "commonChange": -2.69,
+      "spread": 60.69,
+      "spreadChange": -1.19,
+      "commonChange": -2.86,
       "preferredChange": 0.18
     },
     "sk_chemicals": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 42600,
-      "preferredPrice": 23000,
-      "spread": 46.01,
-      "spreadChange": -0.47,
-      "commonChange": 0.0,
-      "preferredChange": 0.88
+      "commonPrice": 42650,
+      "preferredPrice": 23200,
+      "spread": 45.6,
+      "spreadChange": -0.88,
+      "commonChange": 0.12,
+      "preferredChange": 1.75
     },
     "sk": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 596000,
+      "commonPrice": 598000,
       "preferredPrice": 399500,
-      "spread": 32.97,
-      "spreadChange": 0.75,
-      "commonChange": 2.41,
+      "spread": 33.19,
+      "spreadChange": 0.97,
+      "commonChange": 2.75,
       "preferredChange": 1.27
     },
     "hanwha": {
@@ -381,65 +381,65 @@
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 97000,
-      "preferredPrice": 28450,
-      "spread": 70.67,
-      "spreadChange": 0.79,
+      "preferredPrice": 28350,
+      "spread": 70.77,
+      "spreadChange": 0.89,
       "commonChange": 8.02,
-      "preferredChange": 5.18
+      "preferredChange": 4.81
     },
     "mirae_asset": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 26000,
-      "preferredPrice": 8880,
-      "spread": 65.85,
-      "spreadChange": 1.05,
-      "commonChange": 4.0,
-      "preferredChange": 0.91
+      "commonPrice": 25950,
+      "preferredPrice": 8910,
+      "spread": 65.66,
+      "spreadChange": 0.86,
+      "commonChange": 3.8,
+      "preferredChange": 1.25
     },
     "mirae_asset_pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 26000,
-      "preferredPrice": 9300,
-      "spread": 64.23,
-      "spreadChange": 0.99,
-      "commonChange": 4.0,
-      "preferredChange": 1.2
+      "commonPrice": 25950,
+      "preferredPrice": 9460,
+      "spread": 63.55,
+      "spreadChange": 0.31,
+      "commonChange": 3.8,
+      "preferredChange": 2.94
     },
     "amore_holdings_3pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 28950,
+      "commonPrice": 28900,
       "preferredPrice": 22350,
-      "spread": 22.8,
-      "spreadChange": -1.23,
-      "commonChange": -2.69,
+      "spread": 22.66,
+      "spreadChange": -1.37,
+      "commonChange": -2.86,
       "preferredChange": -1.11
     },
     "korea_circuit": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 72600,
+      "commonPrice": 72300,
       "preferredPrice": 13640,
-      "spread": 81.21,
-      "spreadChange": 1.35,
-      "commonChange": 4.46,
+      "spread": 81.13,
+      "spreadChange": 1.27,
+      "commonChange": 4.03,
       "preferredChange": -2.57
     },
     "korea_circuit_2pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 72600,
+      "commonPrice": 72300,
       "preferredPrice": 13500,
-      "spread": 81.4,
-      "spreadChange": 1.49,
-      "commonChange": 4.46,
+      "spread": 81.33,
+      "spreadChange": 1.42,
+      "commonChange": 4.03,
       "preferredChange": -3.3
     },
     "samsung_ct": {
@@ -447,65 +447,65 @@
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 313500,
-      "preferredPrice": 195600,
-      "spread": 37.61,
-      "spreadChange": 1.8,
+      "preferredPrice": 195500,
+      "spread": 37.64,
+      "spreadChange": 1.83,
       "commonChange": 5.91,
-      "preferredChange": 2.95
+      "preferredChange": 2.89
     },
     "bookook_sec": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 47000,
+      "commonPrice": 46950,
       "preferredPrice": 30400,
-      "spread": 35.32,
-      "spreadChange": 5.0,
-      "commonChange": 8.8,
+      "spread": 35.25,
+      "spreadChange": 4.93,
+      "commonChange": 8.68,
       "preferredChange": 1.0
     },
     "dl_enc_pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 49400,
-      "preferredPrice": 19890,
-      "spread": 59.74,
-      "spreadChange": 0.52,
-      "commonChange": 1.65,
-      "preferredChange": 0.35
+      "commonPrice": 49450,
+      "preferredPrice": 19560,
+      "spread": 60.44,
+      "spreadChange": 1.22,
+      "commonChange": 1.75,
+      "preferredChange": -1.31
     },
     "dl_enc_2pref": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 49400,
+      "commonPrice": 49450,
       "preferredPrice": 33800,
-      "spread": 31.58,
-      "spreadChange": 0.51,
-      "commonChange": 1.65,
+      "spread": 31.65,
+      "spreadChange": 0.58,
+      "commonChange": 1.75,
       "preferredChange": 0.9
     },
     "yuhan": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 78600,
+      "commonPrice": 78400,
       "preferredPrice": 65600,
-      "spread": 16.54,
-      "spreadChange": 1.29,
-      "commonChange": 1.55,
+      "spread": 16.33,
+      "spreadChange": 1.08,
+      "commonChange": 1.29,
       "preferredChange": 0.0
     },
     "gs": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 92400,
+      "commonPrice": 92500,
       "preferredPrice": 54600,
-      "spread": 40.91,
-      "spreadChange": 0.57,
-      "commonChange": 3.82,
+      "spread": 40.97,
+      "spreadChange": 0.63,
+      "commonChange": 3.93,
       "preferredChange": 2.82
     },
     "sk_innovation": {
@@ -513,11 +513,11 @@
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 99400,
-      "preferredPrice": 55100,
-      "spread": 44.57,
-      "spreadChange": -0.01,
+      "preferredPrice": 55000,
+      "spread": 44.67,
+      "spreadChange": 0.09,
       "commonChange": 2.58,
-      "preferredChange": 2.61
+      "preferredChange": 2.42
     },
     "kolon_industries": {
       "date": "2026-12-08",
@@ -535,54 +535,54 @@
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 43050,
-      "preferredPrice": 26450,
-      "spread": 38.56,
-      "spreadChange": 0.75,
+      "preferredPrice": 26500,
+      "spread": 38.44,
+      "spreadChange": 0.63,
       "commonChange": 1.41,
-      "preferredChange": 0.19
+      "preferredChange": 0.38
     },
     "hyundai_eandc": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 81800,
-      "preferredPrice": 43600,
-      "spread": 46.7,
-      "spreadChange": -0.08,
-      "commonChange": 1.24,
-      "preferredChange": 1.4
+      "commonPrice": 82200,
+      "preferredPrice": 43550,
+      "spread": 47.02,
+      "spreadChange": 0.24,
+      "commonChange": 1.73,
+      "preferredChange": 1.28
     },
     "hanwha_solutions": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 23150,
-      "preferredPrice": 13770,
-      "spread": 40.52,
-      "spreadChange": 1.32,
+      "preferredPrice": 13820,
+      "spread": 40.3,
+      "spreadChange": 1.1,
       "commonChange": 3.12,
-      "preferredChange": 0.88
+      "preferredChange": 1.25
     },
     "lotte_chilsung": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 107300,
+      "commonPrice": 107200,
       "preferredPrice": 64400,
-      "spread": 39.98,
-      "spreadChange": -0.09,
-      "commonChange": -0.92,
+      "spread": 39.93,
+      "spreadChange": -0.14,
+      "commonChange": -1.02,
       "preferredChange": -0.77
     },
     "yuhwa_sec": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 3060,
+      "commonPrice": 3050,
       "preferredPrice": 2960,
-      "spread": 3.27,
-      "spreadChange": 1.57,
-      "commonChange": 4.08,
+      "spread": 2.95,
+      "spreadChange": 1.25,
+      "commonChange": 3.74,
       "preferredChange": 2.42
     },
     "lx_hausys": {
@@ -600,12 +600,12 @@
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 85400,
-      "preferredPrice": 19120,
-      "spread": 77.61,
-      "spreadChange": 1.05,
-      "commonChange": 4.4,
-      "preferredChange": -0.26
+      "commonPrice": 85200,
+      "preferredPrice": 19240,
+      "spread": 77.42,
+      "spreadChange": 0.86,
+      "commonChange": 4.16,
+      "preferredChange": 0.37
     },
     "daeduck": {
       "date": "2026-12-08",
@@ -634,22 +634,22 @@
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
       "commonPrice": 4215,
-      "preferredPrice": 4080,
-      "spread": 3.2,
-      "spreadChange": 1.37,
+      "preferredPrice": 4100,
+      "spread": 2.73,
+      "spreadChange": 0.9,
       "commonChange": 2.93,
-      "preferredChange": 1.49
+      "preferredChange": 1.99
     },
     "sk_discovery": {
       "date": "2026-12-08",
       "commonTradeDate": "2026-12-08",
       "preferredTradeDate": "2026-12-08",
-      "commonPrice": 55500,
-      "preferredPrice": 40000,
-      "spread": 27.93,
-      "spreadChange": -6.74,
-      "commonChange": -9.02,
-      "preferredChange": 0.38
+      "commonPrice": 55800,
+      "preferredPrice": 40250,
+      "spread": 27.87,
+      "spreadChange": -6.8,
+      "commonChange": -8.52,
+      "preferredChange": 1.0
     }
   },
   "market": {
@@ -711,10 +711,10 @@
       {
         "id": "SP500",
         "name": "S&P500",
-        "price": 7222.54,
-        "change": -74.53,
-        "changePct": -1.02,
-        "marketStatus": "CLOSE",
+        "price": 7257.91,
+        "change": 35.37,
+        "changePct": 0.49,
+        "marketStatus": "OPEN",
         "unit": null,
         "code": null,
         "time": "2026-05-21",
@@ -724,10 +724,10 @@
       }
     ]
   },
-  "averageSpread": 45.12,
-  "averageSpreadChange": 0.54,
-  "indexSpread": 36.2,
-  "indexSpreadChange": 0.45,
+  "averageSpread": 45.09,
+  "averageSpreadChange": 0.52,
+  "indexSpread": 36.18,
+  "indexSpreadChange": 0.43,
   "summary": {
     "market": {
       "id": "KOSPI",
@@ -788,10 +788,10 @@
         {
           "id": "SP500",
           "name": "S&P500",
-          "price": 7222.54,
-          "change": -74.53,
-          "changePct": -1.02,
-          "marketStatus": "CLOSE",
+          "price": 7257.91,
+          "change": 35.37,
+          "changePct": 0.49,
+          "marketStatus": "OPEN",
           "unit": null,
           "code": null,
           "time": "2026-05-21",
@@ -801,18 +801,18 @@
         }
       ]
     },
-    "averageSpread": 45.12,
-    "averageSpreadChange": 0.54,
-    "averageCommonChange": 2.28,
-    "averagePreferredChange": 1.03,
+    "averageSpread": 45.09,
+    "averageSpreadChange": 0.52,
+    "averageCommonChange": 2.34,
+    "averagePreferredChange": 1.12,
     "representativeCount": 48,
     "topWidening": {
       "id": "bookook_sec",
       "name": "부국증권",
       "commonName": "부국증권",
       "preferredName": "부국증권우",
-      "spread": 35.32,
-      "spreadChange": 5.0
+      "spread": 35.25,
+      "spreadChange": 4.93
     },
     "topWideningRunners": [
       {
@@ -820,32 +820,32 @@
         "name": "LG",
         "commonName": "LG",
         "preferredName": "LG우",
-        "spread": 41.31,
-        "spreadChange": 2.55
-      },
-      {
-        "id": "sebang",
-        "name": "세방",
-        "commonName": "세방",
-        "preferredName": "세방우",
-        "spread": 33.5,
-        "spreadChange": 2.15
+        "spread": 41.21,
+        "spreadChange": 2.45
       },
       {
         "id": "daishin_sec_2pref",
         "name": "대신증권/2우B",
         "commonName": "대신증권",
         "preferredName": "대신증권2우B",
-        "spread": 18.02,
-        "spreadChange": 2.03
+        "spread": 18.15,
+        "spreadChange": 2.16
+      },
+      {
+        "id": "sebang",
+        "name": "세방",
+        "commonName": "세방",
+        "preferredName": "세방우",
+        "spread": 33.33,
+        "spreadChange": 1.98
       },
       {
         "id": "samsung_ct",
         "name": "삼성물산",
         "commonName": "삼성물산",
         "preferredName": "삼성물산우B",
-        "spread": 37.61,
-        "spreadChange": 1.8
+        "spread": 37.64,
+        "spreadChange": 1.83
       }
     ],
     "topNarrowing": {
@@ -853,25 +853,25 @@
       "name": "SK디스커버리",
       "commonName": "SK디스커버리",
       "preferredName": "SK디스커버리우",
-      "spread": 27.93,
-      "spreadChange": -6.74
+      "spread": 27.87,
+      "spreadChange": -6.8
     },
     "topNarrowingRunners": [
-      {
-        "id": "hanjinkal",
-        "name": "한진칼",
-        "commonName": "한진칼",
-        "preferredName": "한진칼우",
-        "spread": 60.27,
-        "spreadChange": -1.14
-      },
       {
         "id": "amore_holdings",
         "name": "아모레G",
         "commonName": "아모레퍼시픽홀딩스",
         "preferredName": "아모레퍼시픽홀딩스우",
-        "spread": 60.76,
-        "spreadChange": -1.12
+        "spread": 60.69,
+        "spreadChange": -1.19
+      },
+      {
+        "id": "hanjinkal",
+        "name": "한진칼",
+        "commonName": "한진칼",
+        "preferredName": "한진칼우",
+        "spread": 60.49,
+        "spreadChange": -0.92
       },
       {
         "id": "byc",
@@ -882,12 +882,12 @@
         "spreadChange": -0.91
       },
       {
-        "id": "korea_investment",
-        "name": "한국금융지주",
-        "commonName": "한국금융지주",
-        "preferredName": "한국금융지주우",
-        "spread": 24.9,
-        "spreadChange": -0.85
+        "id": "sk_chemicals",
+        "name": "SK케미칼",
+        "commonName": "SK케미칼",
+        "preferredName": "SK케미칼우",
+        "spread": 45.6,
+        "spreadChange": -0.88
       }
     ]
   }
