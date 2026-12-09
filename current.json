@@ -1,49 +1,49 @@
 {
   "source": "네이버 증권",
-  "lastUpdated": "2026-12-09 20:00:12",
+  "lastUpdated": "2026-12-10 06:58:53",
   "prices": {
     "samsung_elec": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 182300,
+      "commonPrice": 182400,
       "preferredPrice": 151000,
-      "spread": 17.17,
-      "spreadChange": -0.21,
-      "commonChange": -2.51,
+      "spread": 17.21,
+      "spreadChange": -0.17,
+      "commonChange": -2.46,
       "preferredChange": -2.27
     },
     "hyundai_motor": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 274000,
+      "commonPrice": 273500,
       "preferredPrice": 147400,
-      "spread": 46.2,
-      "spreadChange": 0.03,
-      "commonChange": 1.29,
+      "spread": 46.11,
+      "spreadChange": -0.06,
+      "commonChange": 1.11,
       "preferredChange": 1.24
     },
     "hyundai_motor_pref": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 274000,
-      "preferredPrice": 142400,
-      "spread": 48.03,
-      "spreadChange": 0.53,
-      "commonChange": 1.29,
-      "preferredChange": 0.28
+      "commonPrice": 273500,
+      "preferredPrice": 142500,
+      "spread": 47.9,
+      "spreadChange": 0.4,
+      "commonChange": 1.11,
+      "preferredChange": 0.35
     },
     "hyundai_motor_3pref": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 274000,
+      "commonPrice": 273500,
       "preferredPrice": 141900,
-      "spread": 48.21,
-      "spreadChange": 0.34,
-      "commonChange": 1.29,
+      "spread": 48.12,
+      "spreadChange": 0.25,
+      "commonChange": 1.11,
       "preferredChange": 0.64
     },
     "lg_elec": {
@@ -83,11 +83,11 @@
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 144100,
+      "commonPrice": 144000,
       "preferredPrice": 40600,
-      "spread": 71.83,
-      "spreadChange": 0.34,
-      "commonChange": 2.05,
+      "spread": 71.81,
+      "spreadChange": 0.32,
+      "commonChange": 1.98,
       "preferredChange": 0.87
     },
     "samsung_fire": {
@@ -105,55 +105,55 @@
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 22450,
+      "commonPrice": 22500,
       "preferredPrice": 19410,
-      "spread": 13.54,
-      "spreadChange": -1.42,
-      "commonChange": -1.54,
+      "spread": 13.73,
+      "spreadChange": -1.23,
+      "commonChange": -1.32,
       "preferredChange": 0.1
     },
     "daishin_sec_2pref": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 22450,
+      "commonPrice": 22500,
       "preferredPrice": 18670,
-      "spread": 16.84,
-      "spreadChange": -1.36,
-      "commonChange": -1.54,
+      "spread": 17.02,
+      "spreadChange": -1.18,
+      "commonChange": -1.32,
       "preferredChange": 0.11
     },
     "lg_household": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 251500,
+      "commonPrice": 252000,
       "preferredPrice": 95900,
-      "spread": 61.87,
-      "spreadChange": 0.33,
-      "commonChange": 1.82,
+      "spread": 61.94,
+      "spreadChange": 0.4,
+      "commonChange": 2.02,
       "preferredChange": 0.95
     },
     "doosan": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 623000,
+      "commonPrice": 624000,
       "preferredPrice": 233000,
-      "spread": 62.6,
-      "spreadChange": -0.19,
-      "commonChange": -3.41,
+      "spread": 62.66,
+      "spreadChange": -0.13,
+      "commonChange": -3.26,
       "preferredChange": -2.92
     },
     "doosan_2pref": {
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 623000,
+      "commonPrice": 624000,
       "preferredPrice": 183200,
-      "spread": 70.59,
-      "spreadChange": -0.37,
-      "commonChange": -3.41,
+      "spread": 70.64,
+      "spreadChange": -0.32,
+      "commonChange": -3.26,
       "preferredChange": -2.19
     },
     "korea_investment": {
@@ -171,11 +171,11 @@
       "date": "2026-12-09",
       "commonTradeDate": "2026-12-09",
       "preferredTradeDate": "2026-12-09",
-      "commonPrice": 946000,
+      "commonPrice": 945000,
       "preferredPrice": 333000,
-      "spread": 64.8,
-      "spreadChange": -0.39,
-      "commonChange": -2.27,
+      "spread": 64.76,
+      "spreadChange": -0.43,
+      "commonChange": -2.38,
       "preferredChange": -1.19
     },
     "nh_investment": {
@@ -711,9 +711,9 @@
       {
         "id": "SP500",
         "name": "S&P500",
-        "price": 7257.08,
-        "change": 34.54,
-        "changePct": 0.48,
+        "price": 7258.07,
+        "change": 0.99,
+        "changePct": 0.01,
         "marketStatus": "CLOSE",
         "unit": null,
         "code": null,
@@ -724,10 +724,10 @@
       }
     ]
   },
-  "averageSpread": 45.28,
+  "averageSpread": 45.29,
   "averageSpreadChange": 0.12,
-  "indexSpread": 36.23,
-  "indexSpreadChange": -0.07,
+  "indexSpread": 36.24,
+  "indexSpreadChange": -0.06,
   "summary": {
     "market": {
       "id": "KOSPI",
@@ -788,9 +788,9 @@
         {
           "id": "SP500",
           "name": "S&P500",
-          "price": 7257.08,
-          "change": 34.54,
-          "changePct": 0.48,
+          "price": 7258.07,
+          "change": 0.99,
+          "changePct": 0.01,
           "marketStatus": "CLOSE",
           "unit": null,
           "code": null,
@@ -801,7 +801,7 @@
         }
       ]
     },
-    "averageSpread": 45.28,
+    "averageSpread": 45.29,
     "averageSpreadChange": 0.12,
     "averageCommonChange": 0.08,
     "averagePreferredChange": -0.25,
@@ -858,20 +858,20 @@
     },
     "topNarrowingRunners": [
       {
-        "id": "daishin_sec_2pref",
-        "name": "대신증권/2우B",
-        "commonName": "대신증권",
-        "preferredName": "대신증권2우B",
-        "spread": 16.84,
-        "spreadChange": -1.36
-      },
-      {
         "id": "yuanta_sec",
         "name": "유안타증권",
         "commonName": "유안타증권",
         "preferredName": "유안타증권우",
         "spread": 2.03,
         "spreadChange": -1.28
+      },
+      {
+        "id": "daishin_sec_2pref",
+        "name": "대신증권/2우B",
+        "commonName": "대신증권",
+        "preferredName": "대신증권2우B",
+        "spread": 17.02,
+        "spreadChange": -1.18
       },
       {
         "id": "samsung_sdi",
