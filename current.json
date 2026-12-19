@@ -1,6 +1,6 @@
 {
   "source": "네이버 증권",
-  "lastUpdated": "2026-12-19 06:51:41",
+  "lastUpdated": "2026-12-19 09:07:26",
   "prices": {
     "samsung_elec": {
       "date": "2026-12-18",
@@ -727,7 +727,7 @@
   "averageSpread": 44.61,
   "averageSpreadChange": -0.16,
   "indexSpread": 35.05,
-  "indexSpreadChange": -0.11,
+  "indexSpreadChange": 0.27,
   "summary": {
     "market": {
       "id": "KOSPI",
